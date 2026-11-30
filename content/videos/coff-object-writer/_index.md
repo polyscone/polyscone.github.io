@@ -3,6 +3,7 @@ title = "COFF Object Writer"
 description = "Writing Windows COFF object files, with section headers, symbols, relocations, long names and relocation overflow support."
 weight = 5
 index_id = "coff-object-file-writer"
+shared_videos = ["/videos/compiler-toolchain/090-replacing-hard-coded-arch-values"]
 parent_series = "/videos/compiler-toolchain"
 playlist = "https://www.youtube.com/playlist?list=PLSCWttVpvRvQ"
 +++

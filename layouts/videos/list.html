@@ -35,6 +35,10 @@
 				{{$videos = where $.FirstSection.RegularPagesRecursive "Params.collection" .}}
 			{{end}}
 
+			{{range .Params.shared_videos}}
+				{{with site.GetPage .}}{{$videos = $videos | append .}}{{end}}
+			{{end}}
+
 			{{with $videos}}
 				<h2 id="videos">Videos</h2>
 				{{partial "video-entries.html" (dict "videos" .ByWeight)}}

@@ -3,6 +3,7 @@ title = "ELF Object Writer"
 description = "Packaging generated code into ELF relocatable objects, with sections, string tables, symbols, relocations and .bss support."
 weight = 4
 index_id = "elf-object-file-writer"
+shared_videos = ["/videos/compiler-toolchain/090-replacing-hard-coded-arch-values"]
 parent_series = "/videos/compiler-toolchain"
 playlist = "https://www.youtube.com/playlist?list=PLQhDnqkMbbjw"
 +++
